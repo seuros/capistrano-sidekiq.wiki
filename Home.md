@@ -23,7 +23,7 @@ cap sidekiq:stop                   # Stop sidekiq
 ### Config with `capistrano-sidekiq`
 Before running sidekiq in your server, you can configure the behaviour of your Sidekiq instances through `capistrano-sidekiq`.
 
-Sidekiq allows a quite wide range of command parameters at boot time. For example: 
+Sidekiq allows quite wide range of command parameters at boot time. For example: 
 
 ``` bash
 bundle exec sidekiq 
