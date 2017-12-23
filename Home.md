@@ -86,7 +86,7 @@ set :sidekiq_config, -> { File.join(shared_path, 'config', 'sidekiq.yml') }
 
 ##### sidekiq_default_hooks
 
-`capistrano-sidekiq` adds some default hooks when `capistrano-rails` is installed.
+`capistrano-sidekiq` adds some default hooks:
 ```
 task :add_default_hooks do
   after 'deploy:starting', 'sidekiq:quiet'
@@ -96,7 +96,7 @@ task :add_default_hooks do
 end
 ```
 
-Sidekiq will start or stop automatically during Rails deployments. Just set `sidekiq_default_hooks` to `false` if you don't want this to happen.
+Sidekiq will start or stop automatically during deployments. Just set `sidekiq_default_hooks` to `false` if you don't want this to happen.
 
 ### Start manually
 
@@ -104,8 +104,3 @@ Try:
 ```
 $ cap production sidekiq:start
 ```
-
-
-### Other 
-
-Remember to set `pty` to `false` in Capistrano 3.x to start Sidekiq. A [Github issue](https://github.com/seuros/capistrano-sidekiq/issues/23) about it is currently opened.
