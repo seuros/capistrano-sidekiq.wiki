@@ -9,6 +9,12 @@ Add `capistrano-sidekiq` to your Gemfile
 gem 'capistrano-sidekiq' , group: :development
 ```
 
+Load the following in your Capfile
+
+``` ruby
+require 'capistrano/sidekiq'
+```
+
 Run `cap -T sidekiq` in the terminal to get a full list of the sidekiq commands:
 
 ``` bash
