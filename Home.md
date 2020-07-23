@@ -72,7 +72,7 @@ All these settings can be forwarded to Sidekiq from `capistrano-sidekiq`, settin
 :sidekiq_config => nil
 :sidekiq_queue => nil
 :sidekiq_timeout =>  10
-:sidekiq_role =>  :app
+:sidekiq_roles =>  [:app]
 :sidekiq_processes =>  1
 :sidekiq_concurrency => nil
 ```
